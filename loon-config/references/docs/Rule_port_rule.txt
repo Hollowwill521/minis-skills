@@ -1,0 +1,26 @@
+
+规则
+端口规则
+本页总览
+端口规则
+
+端口规则按请求的源端口或目标端口匹配，适用于 Loon 3.1.7 及以上版本。
+
+支持单个端口、闭区间和比较表达式：
+
+443
+80-443
+>=443
+
+SRC-PORT​
+
+SRC-PORT,443,DIRECT
+SRC-PORT,80-443,DIRECT
+SRC-PORT,>=443,DIRECT
+
+DEST-PORT​
+
+DEST-PORT,443,DIRECT
+DEST-PORT,80-443,DIRECT
+DEST-PORT,>=443,DIRECT
+
